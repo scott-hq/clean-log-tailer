@@ -1,0 +1,11 @@
+# scott-hq local ignores (c34c6a)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.mypy_cache/
